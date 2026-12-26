@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Tugas (To-Do List)</title>
+  <!-- CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Daftar Tugas</h1>
+
+    <!-- Form untuk tambah tugas (mendukung klik tombol & tekan Enter) -->
+    <form id="todo-form" class="todo-form">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="Tulis tugas baru di sini..."
+        autocomplete="off"
+      >
+      <button type="submit" id="add-btn">Tambah</button>
+    </form>
+
+    <!-- Pesan error singkat jika input kosong -->
+    <p id="error-msg" class="error-msg" aria-live="polite"></p>
+
+    <!-- Fitur ekstra: info jumlah tugas & filter -->
+    <div class="toolbar">
+      <span id="task-counter">0 tugas tersisa</span>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+        <button type="button" class="filter-btn" data-filter="active">Belum</button>
+        <button type="button" class="filter-btn" data-filter="completed">Selesai</button>
+      </div>
+    </div>
+
+    <!-- Tempat daftar tugas ditampilkan -->
+    <ul id="todo-list" class="todo-list"></ul>
+    <p id="empty-state" class="empty-state">Belum ada tugas. Yuk tambahkan!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
